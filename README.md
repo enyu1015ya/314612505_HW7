@@ -283,6 +283,8 @@ The main demonstration screenshot is:
 
 ```text
 screenshots/demo_main.png
+```
+
 
 ## 11. Notes
 
