@@ -275,17 +275,14 @@ Inference Steps: 25
 
 ---
 
-## 10. Demonstration Materials
+## 10. Demonstration
 
-The final submission screenshot is included as:
+Several screenshots are provided in the `screenshots/` folder to demonstrate the app interface, prompt generation process, and diffusion-generated image results.
+
+The main demonstration screenshot is:
 
 ```text
-314612505_HW7.png
-```
-
-This screenshot shows the user input, generation settings, LLM prompt output, and diffusion-generated image.
-
----
+screenshots/demo_main.png
 
 ## 11. Notes
 
@@ -294,14 +291,3 @@ This screenshot shows the user input, generation settings, LLM prompt output, an
 - GPU is recommended for diffusion model inference.
 - If image generation is too slow, reduce the inference steps to 10–15.
 
----
-
-## 12. Submission
-
-Please submit two files:
-
-1. `314612505_HW7.txt`  
-   This file should contain the public GitHub repository link or Google Drive sharing link.
-
-2. `314612505_HW7.png`  
-   This file is the demonstration screenshot.
