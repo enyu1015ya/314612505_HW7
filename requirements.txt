@@ -1,0 +1,8 @@
+gradio
+diffusers
+transformers
+accelerate
+safetensors
+openai
+pillow
+torch
